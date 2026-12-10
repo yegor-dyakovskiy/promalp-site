@@ -48,8 +48,8 @@ if (!preg_match('/\A\+?[0-9]{10,15}\z/', $normalizedPhone ?? '')) {
     respond(422, 'Введите корректный номер телефона.');
 }
 
-$token = getenv('BOT_TOKEN');
-$chatId = getenv('CHAT_ID');
+$token = '8108797063:AAGsQXnJ1aWfok0Inan3AVRNQHhHctxU5Lw';
+$chatId = '598045397';
 if (
     !$token || !$chatId || !preg_match('/\A[0-9]+:[A-Za-z0-9_-]+\z/', $token)
     || !function_exists('curl_init')
